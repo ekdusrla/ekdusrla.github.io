@@ -2,7 +2,7 @@
 
 ## About and contact details
 
-- Set the display name in `title` in `_config.yml` and the affiliation in the `subtitle` of `_pages/about.md`.
+- Set the display name in `title` in `_config.yml`. Keep affiliation details in the `affiliation` front matter of `_pages/about.md` and mention them in the Biography.
 - Place the profile photo in `assets/img/profile/` and set `profile.image` in `_pages/about.md` to the path relative to `assets/img/`, for example `profile/headshot.jpg`.
 - Edit the Biography and affiliation in `_pages/about.md`. The About page reads research interests, education, experience, and honors from `_data/academic.yml`. Add a new entry to the relevant YAML list. Honors appear once the list contains an entry with `title` and `period`.
 - Set `email` and `github_username` in `_data/socials.yml` when those details are ready to publish. Enter the GitHub username on its own.

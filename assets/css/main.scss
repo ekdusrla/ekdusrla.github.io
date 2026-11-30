@@ -78,8 +78,16 @@ html[data-theme="dark"] {
     text-decoration-thickness: 2px;
   }
 
-  .post-header .desc span {
-    display: block;
+  .post:has(.academic-intro-contact) > .post-header {
+    margin-block-end: 0.625rem;
+
+    .post-title {
+      margin-block-end: 0;
+    }
+
+    .desc:empty {
+      display: none;
+    }
   }
 
   .profile {
@@ -92,7 +100,6 @@ html[data-theme="dark"] {
     display: none;
   }
 
-  .academic-role,
   .academic-interests dt {
     font-weight: 600;
   }
@@ -101,6 +108,10 @@ html[data-theme="dark"] {
     display: flex;
     flex-wrap: wrap;
     gap: 0.25rem 1.25rem;
+  }
+
+  .academic-intro-contact {
+    margin-block-end: 1.125rem;
   }
 
   .academic-interests dd {

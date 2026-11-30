@@ -2,10 +2,10 @@
 layout: about
 title: About
 permalink: /
-subtitle: >
-  <span class="academic-role">Undergraduate Researcher</span>
-  <span>Department of Artificial Intelligence</span>
-  <span>Kyung Hee University</span>
+affiliation:
+  role: Undergraduate Researcher
+  department: Department of Artificial Intelligence
+  institution: Kyung Hee University
 cv_pdf: /assets/pdf/academic-cv.pdf
 
 profile:
@@ -22,15 +22,13 @@ latest_posts:
 ---
 
 {% assign cv_pdf = site.static_files | where: 'path', page.cv_pdf | first %}
-<p class="academic-contact">
+<p class="academic-contact academic-intro-contact">
   <a href="mailto:{{ site.data.socials.email }}">Email</a>
   <a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a>
   {% if cv_pdf %}
     <a href="{{ page.cv_pdf | relative_url }}">Download CV (PDF)</a>
   {% endif %}
 </p>
-
-## Biography
 
 I am an undergraduate student and researcher at Kyung Hee University, majoring in Artificial Intelligence. My primary research interest lies in Medical AI, particularly medical image and video analysis. I am currently exploring efficient model architectures and spatiotemporal modeling for medical visual understanding.
 
