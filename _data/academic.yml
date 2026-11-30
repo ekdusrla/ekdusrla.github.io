@@ -1,0 +1,25 @@
+research_interests:
+  - name: Medical AI (Primary)
+    description: Medical image and video analysis, spatiotemporal modeling, state space models, and efficient deep learning for healthcare applications.
+  - name: Efficient AI
+    description: Adaptive computation, efficient model architectures, and computational efficiency.
+  - name: Multimodal AI
+    description: Visual understanding, multimodal learning, and information preservation.
+  - name: LLM Reasoning
+    cv_name: Efficient LLM Reasoning
+    description: Efficient reasoning, test-time computation, and dynamic reasoning budget allocation.
+
+education: |
+  **Kyung Hee University**
+
+  B.S. in Artificial Intelligence (in progress), College of Software Convergence
+
+  Mar. 2024 – Present
+
+professional_experience: |
+  **ITIVAI — AI Intern**
+
+  Jun. 2026 – Aug. 2026
+
+  - Performed data labeling and preprocessing for smart factory AI solutions.
+  - Participated in AI model training for industrial applications.
