@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Probe-Based Reasoning Budget Allocation for Large Language Models
-category: Ongoing Research
+category: Course Projects
 research_area: Large Language Models, Efficient Reasoning
 research_period: Oct. 2026 – Present
 status: Ongoing
@@ -12,6 +12,7 @@ summary: Exploring lightweight approaches to dynamic reasoning budget allocation
 - **Research area:** {{ page.research_area }}
 - **Research period:** {{ page.research_period }}
 - **Project status:** {{ page.status }}
+- **Project category:** {{ page.category }}
 
 ## Overview
 

@@ -15,7 +15,7 @@ nav_order: 1
     <h2>{{ category }}</h2>
       {% for project in projects %}
         <article class="academic-project">
-          <h3><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></h3>
+          <h3>{{ project.title | escape }}</h3>
           <p class="academic-meta">
             {{ project.research_area | escape }}<br>
             {{ project.research_period | escape }}{% if project.status and project.status != category_status %} · {{ project.status | escape }}{% endif %}
