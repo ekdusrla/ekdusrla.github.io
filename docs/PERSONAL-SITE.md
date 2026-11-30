@@ -4,12 +4,12 @@
 
 - Set the display name in `title` in `_config.yml` and the affiliation in the `subtitle` of `_pages/about.md`.
 - Place the profile photo in `assets/img/profile/` and set `profile.image` in `_pages/about.md` to the path relative to `assets/img/`, for example `profile/headshot.jpg`.
-- Edit the Biography in `_pages/about.md`. About and CV share the research interests in `_data/academic.yml`. About displays each description and CV displays the labels. Education and Professional Experience use Markdown block scalars in the same file and appear on CV.
+- Edit the Biography and affiliation in `_pages/about.md`. The About page reads research interests, education, experience, and honors from `_data/academic.yml`. Add a new entry to the relevant YAML list. Honors appear once the list contains an entry with `title` and `period`.
 - Set `email` and `github_username` in `_data/socials.yml` when those details are ready to publish. Enter the GitHub username on its own.
 
 ## Research projects
 
-Create one Markdown file per project in `_projects/` using a descriptive filename, such as `project-slug.md`. Jekyll publishes it at `/research/project-slug/`. Use `Completed Research`, `Ongoing Research`, or `Course Projects` for `category`. Use `selected: true` to also list the project on About.
+Create one Markdown file per project in `_projects/` using a descriptive filename, such as `project-slug.md`. Jekyll publishes it at `/research/project-slug/`. Use `Completed Research`, `Ongoing Research`, or `Course Projects` for `category`. Set `summary` for the Research listing and add `github_url` when a repository is available.
 
 ```markdown
 ---
@@ -19,7 +19,6 @@ category: Ongoing Research
 research_area: "[Research area]"
 research_period: "[Month YYYY to present]"
 status: "[Project status]"
-selected: false
 summary: "[One-sentence project summary]"
 ---
 
@@ -58,9 +57,11 @@ summary: "[One-sentence project summary]"
 
 Place figures in `assets/img/research/` and use Markdown image syntax with descriptive alt text. The legacy numbered project files are excluded from deployment.
 
-## CV
+## CV and theme
 
-Write the public CV in `_pages/cv.md`. Add Research Experience, Honors & Awards, and Publications & Presentations when details are available. To enable the PDF download, place the English CV at `assets/pdf/academic-cv.pdf` or adjust `cv_pdf` to match a different local file. Jekyll only renders the link when the PDF is in the site's static files. The RenderCV data and automation can be configured separately if needed.
+The navigation contains About and Research. The legacy `/cv/` page uses the theme's three-second redirect to About and is excluded from the sitemap. Add `assets/pdf/academic-cv.pdf` to show a download link alongside the About contact links. To restore a separate CV, replace the redirect front matter and body of `_pages/cv.md` and use the academic data or the available RenderCV integration.
+
+The site stylesheet at `assets/css/main.scss` loads the al-folio Sass modules and sets `--global-theme-color` for light and dark modes. Hover colors follow the same token. Update these values to change the accent. Review the module list against the gem's entry point when updating `al_folio_core`.
 
 ## Bringing back a feature
 

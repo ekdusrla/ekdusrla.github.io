@@ -14,16 +14,19 @@ nav_order: 1
   {% if projects.size > 0 %}
     <h2>{{ category }}</h2>
       {% for project in projects %}
-        <article>
+        <article class="academic-project">
           <h3><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></h3>
-          <p>
+          <p class="academic-meta">
             {{ project.research_area | escape }}<br>
             {{ project.research_period | escape }}{% if project.status and project.status != category_status %} · {{ project.status | escape }}{% endif %}
           </p>
           <p>{{ project.summary | escape }}</p>
-          {% if project.github_url %}
-            <p><a href="{{ project.github_url | escape }}">GitHub</a></p>
-          {% endif %}
+          <p class="academic-contact">
+            <a href="{{ project.url | relative_url }}" aria-label="Project details: {{ project.title | escape }}">Project details</a>
+            {% if project.github_url %}
+              <a href="{{ project.github_url | escape }}">GitHub</a>
+            {% endif %}
+          </p>
         </article>
       {% endfor %}
   {% endif %}

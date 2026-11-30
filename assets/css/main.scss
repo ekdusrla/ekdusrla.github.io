@@ -1,0 +1,150 @@
+---
+---
+
+@charset "utf-8";
+
+// Keep the al_folio_core 1.0.15 entry point and append site styles after it.
+@use "sass:math";
+@use "sass:string";
+@use "variables" with (
+  $max-content-width: {{site.max_width | default: "930px"}}
+);
+@use "themes";
+@use "layout";
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+:root {
+  --global-theme-color: #0d326f;
+  --global-hover-color: var(--global-theme-color);
+  --global-text-color: #2b3038;
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #8dafe8;
+  --global-hover-color: var(--global-theme-color);
+  --global-hover-text-color: var(--global-bg-color);
+}
+
+[role="main"] {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  padding-inline: clamp(1rem, 4vw, 2rem);
+  overflow-wrap: anywhere;
+
+  h1,
+  h2,
+  h3 {
+    color: var(--global-theme-color);
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 5vw, 2.5rem);
+  }
+
+  h2 {
+    margin-block: 2.25rem 1rem;
+    padding-block-start: 1rem;
+    border-block-start: 1px solid var(--global-divider-color);
+    font-size: 1.5rem;
+  }
+
+  h3 {
+    margin-block: 0 0.35rem;
+    font-size: 1.125rem;
+  }
+
+  p {
+    margin-block-end: 0.875rem;
+  }
+
+  a {
+    color: var(--global-theme-color);
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+  }
+
+  a:hover {
+    text-decoration-thickness: 2px;
+  }
+
+  .post-header .desc span {
+    display: block;
+  }
+
+  .profile {
+    float: none;
+    max-width: 15rem;
+    margin: 0 0 1rem;
+  }
+
+  .profile:not(:has(img)) {
+    display: none;
+  }
+
+  .academic-role,
+  .academic-interests dt {
+    font-weight: 600;
+  }
+
+  .academic-contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+  }
+
+  .academic-interests dd {
+    margin: 0 0 1rem;
+  }
+
+  .academic-entry + .academic-entry,
+  .academic-project + .academic-project {
+    margin-block-start: 2rem;
+  }
+
+  .academic-entry header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0 1.5rem;
+  }
+
+  .academic-entry header p {
+    margin-block-end: 0.5rem;
+  }
+
+  .academic-meta {
+    color: color-mix(in srgb, var(--global-text-color) 78%, var(--global-bg-color));
+    font-size: 0.875rem;
+  }
+}
+
+[role="main"] a:focus-visible,
+#navbar a:focus-visible {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 3px;
+}
+
+@media (max-width: 575px) {
+  [role="main"] {
+    font-size: 1rem;
+
+    h2 {
+      margin-block-start: 2rem;
+    }
+
+    .academic-entry header {
+      display: block;
+    }
+  }
+}
