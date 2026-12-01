@@ -7,7 +7,7 @@ nav_order: 1
 ---
 
 {% assign projects = site.projects | sort: 'title' %}
-<div>
+<div class="academic-project-list">
   {% for project in projects %}
     <article class="academic-project">
       <h3>{{ project.title | escape }}</h3>

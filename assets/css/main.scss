@@ -52,6 +52,14 @@ html[data-theme="dark"] {
     font-size: clamp(2rem, 5vw, 2.5rem);
   }
 
+  .post:has(.academic-intro-contact, .academic-project-list) > .post-header > .post-title {
+    font-size: 2rem;
+
+    @media (max-width: 575px) {
+      font-size: 1.75rem;
+    }
+  }
+
   h2 {
     margin-block: 2.25rem 1rem;
     padding-block-start: 1rem;
