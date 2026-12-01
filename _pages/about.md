@@ -30,7 +30,7 @@ latest_posts:
   {% endif %}
 </p>
 
-I am an undergraduate student and researcher at Kyung Hee University, majoring in Artificial Intelligence. My primary research interest lies in Medical AI, particularly medical image and video analysis. I am currently exploring efficient model architectures and spatiotemporal modeling for medical visual understanding.
+I am an undergraduate student and researcher at Kyung Hee University in South Korea, majoring in Artificial Intelligence. My primary research interest lies in Medical AI, particularly medical image and video analysis. I am currently exploring efficient model architectures and spatiotemporal modeling for medical visual understanding.
 
 My broader interests include adaptive computation, multimodal learning, and efficient reasoning in large language models.
 

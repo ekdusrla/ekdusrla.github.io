@@ -9,28 +9,29 @@
 
 ## Research projects
 
-Create one Markdown file per project in `_projects/` using a descriptive filename, such as `project-slug.md`. Jekyll publishes it at `/research/project-slug/`. Use `Completed Research`, `Ongoing Research`, or `Course Projects` for `category`. Set `summary` for the Research listing and add `github_url` when a repository is available.
+Create one Markdown file per project in `_projects/` using a descriptive filename, such as `project-slug.md`. Jekyll publishes it at `/research/project-slug/`. The Research listing displays all projects together. Keep `category` and `status` as internal metadata. Set `summary` for the listing and add `github_url` when a repository is available.
 
 ```markdown
 ---
 layout: page
 title: "[Project title]"
-category: Ongoing Research
+category: Course Projects
 research_area: "[Research area]"
 research_period: "[Month YYYY to present]"
 status: "[Project status]"
 summary: "[One-sentence project summary]"
+github_url: "[Repository URL]"
 ---
 
-- **Research area** {{ page.research_area }}
-- **Research period** {{ page.research_period }}
-- **Project status** {{ page.status }}
+- **Research area:** {{ page.research_area }}
+- **Research period:** {{ page.research_period }}
+- [GitHub]({{ page.github_url }})
 
-## Research Motivation
+## Overview
 
 [Explain why the problem matters.]
 
-## Research Question
+## Research Questions
 
 [State the question the project addresses.]
 
@@ -41,18 +42,6 @@ summary: "[One-sentence project summary]"
 ## Key Findings
 
 [Summarize verified findings or describe the current stage.]
-
-## Personal Contributions
-
-[Describe your own work and responsibilities.]
-
-## Links
-
-[Add GitHub, report, or paper links when available.]
-
-## Research Figures
-
-[Add figures with descriptive alt text and captions.]
 ```
 
 Place figures in `assets/img/research/` and use Markdown image syntax with descriptive alt text. The legacy numbered project files are excluded from deployment.

@@ -3,8 +3,8 @@ layout: page
 title: Shortcut Learning Dynamics in Neural Networks
 category: Course Projects
 research_area: Explainable AI, Model Reliability, Computer Vision
-research_period: Oct. 2026 – Nov. 2026
-status: Completed
+research_period: Oct. 2026 – Present
+status: Ongoing
 selected: true
 summary: Investigating the learning dynamics of core and spurious features in neural networks.
 github_url: https://github.com/ekdusrla/shortcut-learning-dynamics
@@ -12,7 +12,7 @@ github_url: https://github.com/ekdusrla/shortcut-learning-dynamics
 
 - **Research area:** {{ page.research_area }}
 - **Research period:** {{ page.research_period }}
-- **Project status:** {{ page.status }} · Team course research project
+- [GitHub]({{ page.github_url }})
 
 ## Overview
 
@@ -25,10 +25,11 @@ This project investigates how neural networks learn and rely on core and spuriou
 
 ## Methodology
 
-- The team conducted controlled experiments using Colored MNIST and Waterbirds.
-- The team compared feature learning dynamics across VGG11-BN and ResNet18.
-- The team analyzed model behavior using linear probing, Grad-CAM, and counterfactual interventions.
-- The team investigated the effects of dynamically changing spurious correlations during training.
+- Conduct controlled experiments using Colored MNIST and Waterbirds with varying levels of spurious correlation.
+- Compare feature learning dynamics across VGG11-BN and ResNet18 architectures.
+- Track core and spurious feature representations throughout training using epoch-wise linear probing.
+- Analyze model behavior through Grad-CAM, counterfactual interventions, and prediction flip rates.
+- Investigate the effects of dynamically changing spurious correlations on model robustness and core feature utilization.
 
 ## Key Findings
 
@@ -36,5 +37,3 @@ This project investigates how neural networks learn and rely on core and spuriou
 - The emergence of core feature representations did not necessarily coincide with their robust utilization in model predictions.
 - Stronger spurious correlations delayed robust core feature utilization under several experimental conditions.
 - Dynamic correlation schedules improved robustness in the evaluated Colored MNIST setting.
-
-[View the project on GitHub]({{ page.github_url }})
